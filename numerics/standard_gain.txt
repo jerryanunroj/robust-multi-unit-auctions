@@ -1,0 +1,11 @@
+n = 8, a/b = 0.005, 0.010, ..., 0.995. Percent of the benchmark.
+Largest gap between the bound for standard mechanisms and the best random reserve
+k   gap     at a/b  random  standard (at most)
+2   1.0507  0.085   33.879  34.930
+3   1.2862  0.140   37.966  39.252
+4   1.2785  0.195   41.552  42.831
+5   1.1416  0.245   44.469  45.611
+6   0.8952  0.295   47.244  48.139
+7   0.5073  0.350   50.209  50.717
+largest gap over all k: 1.2862
+For k = 1 and k = 8 the gap is zero (Proposition 6 and Proposition A-1).
