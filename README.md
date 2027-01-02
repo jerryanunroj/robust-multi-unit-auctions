@@ -1,6 +1,6 @@
 # Robust Multi-Unit Auctions
 
-This repository contains the Lean formalization of the paper [*Robust Multi-Unit Auctions*](paper/robust-multi-unit-auctions.pdf) by Jerry Anunrojwong. A seller has `k` identical units and faces `n` buyers whose values are i.i.d. draws from an unknown distribution on `[a,b]`. The paper finds the auction with the best worst-case guarantee and measures what the seller loses if she may use only simpler auctions.
+This repository contains the Lean formalization of the paper [*Robust Multi-Unit Auctions*](paper/robust-multi-unit-auctions.pdf) ([SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7870258)) by Jerry Anunrojwong. A seller has `k` identical units and faces `n` buyers whose values are i.i.d. draws from an unknown distribution on `[a,b]`. The paper finds the auction with the best worst-case guarantee and measures what the seller loses if she may use only simpler auctions.
 
 Every theorem, proposition, lemma, corollary and numbered example in the paper and its electronic companion is proved here in Lean 4. There is no `sorry` and no project axiom. Every declaration depends only on the three standard axioms of Lean: `propext`, `Classical.choice` and `Quot.sound`.
 
